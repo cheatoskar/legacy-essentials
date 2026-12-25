@@ -282,3 +282,11 @@ See [CHANGELOG.md](CHANGELOG.md).
 ## License
 
 MIT ([LICENSE](LICENSE)). `vendor/horizon/imgui` is Dear ImGui (MIT, see its `LICENSE.txt`).
+
+---
+
+## How my projects fit together
+
+[![How my TrackMania projects fit together: games, loaders, mods, OpenTMF and the launcher](https://raw.githubusercontent.com/cheatoskar/tm-horizon/main/docs/images/ecosystem.png)](https://github.com/cheatoskar/tm-horizon/blob/main/docs/ecosystem.md)
+
+What runs where, and what runs together: [overview](https://github.com/cheatoskar/tm-horizon/blob/main/docs/ecosystem.md).
